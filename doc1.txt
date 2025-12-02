@@ -1,0 +1,26 @@
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+    //Variables del programa
+        int numUsuario;
+        int verificarNumero;
+        // Scanner para tomar el numero por el usuario
+        Scanner teclado = new Scanner(System.in);
+
+        //Solcitamos numero definido por el usuario
+        System.out.println("Digita un numero: ");
+        numUsuario = teclado.nextInt();
+        System.out.println(numUsuario);
+
+        //Evaluamos el numero.
+        verificarNumero = numUsuario / 2;
+
+        //Abrimos condicionantes para evaluar el numero
+        if(verificarNumero % 2 == 0){
+            System.out.println("Tu numero es par");
+        }else{
+            System.out.println("El numero es impar.");
+        }
+    }
+}
